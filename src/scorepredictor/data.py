@@ -13,6 +13,7 @@ error and at-risk recall per group (see fairness.py).
 from __future__ import annotations
 
 import io
+import os
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -21,7 +22,9 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 
 URL = "https://archive.ics.uci.edu/static/public/320/student+performance.zip"
-ROOT = Path(__file__).resolve().parents[2]
+# Working directory for data/, models/, reports/ and mlflow.db. Defaults to where you run the
+# commands (the repo root in development, /app in Docker); override with SCOREPREDICTOR_HOME.
+ROOT = Path(os.environ.get("SCOREPREDICTOR_HOME", Path.cwd()))
 RAW = ROOT / "data" / "raw"
 SEED = 42
 PASS_MARK = 10  # Portuguese system: below 10/20 is a fail
