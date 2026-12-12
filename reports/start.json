@@ -1,0 +1,59 @@
+{
+  "stage": "start",
+  "n_train": 835,
+  "n_test": 209,
+  "cv": {
+    "Mean baseline": {
+      "rmse": 3.852,
+      "mae": 2.845,
+      "r2": -0.005
+    },
+    "Ridge": {
+      "rmse": 3.464,
+      "mae": 2.511,
+      "r2": 0.188
+    },
+    "Random forest": {
+      "rmse": 3.22,
+      "mae": 2.335,
+      "r2": 0.298
+    },
+    "XGBoost": {
+      "rmse": 3.178,
+      "mae": 2.351,
+      "r2": 0.316
+    },
+    "LightGBM": {
+      "rmse": 3.204,
+      "mae": 2.395,
+      "r2": 0.305
+    },
+    "XGBoost (tuned)": {
+      "rmse": 3.162
+    },
+    "LightGBM (tuned)": {
+      "rmse": 3.158
+    }
+  },
+  "chosen": "LightGBM (tuned)",
+  "threshold": 12.0,
+  "test": {
+    "rmse": 3.064,
+    "mae": 2.249,
+    "r2": 0.39,
+    "at_risk_recall": 0.913,
+    "at_risk_precision": 0.344,
+    "flag_rate": 0.584
+  },
+  "test_mean_baseline": {
+    "rmse": 3.945,
+    "mae": 2.79,
+    "r2": -0.011
+  },
+  "registry": {
+    "registered": true,
+    "model_name": "student-grade-start",
+    "version": 1,
+    "promoted_to_champion": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "sex": {
+    "F": {
+      "n": 115,
+      "mae": 2.327,
+      "at_risk_n": 23,
+      "at_risk_recall": 0.87,
+      "flag_rate": 0.565
+    },
+    "M": {
+      "n": 94,
+      "mae": 2.155,
+      "at_risk_n": 23,
+      "at_risk_recall": 0.957,
+      "flag_rate": 0.606
+    }
+  },
+  "school": {
+    "GP": {
+      "n": 159,
+      "mae": 2.188,
+      "at_risk_n": 33,
+      "at_risk_recall": 0.909,
+      "flag_rate": 0.541
+    },
+    "MS": {
+      "n": 50,
+      "mae": 2.446,
+      "at_risk_n": 13,
+      "at_risk_recall": 0.923,
+      "flag_rate": 0.72
+    }
+  },
+  "address": {
+    "R": {
+      "n": 60,
+      "mae": 2.56,
+      "at_risk_n": 18,
+      "at_risk_recall": 0.944,
+      "flag_rate": 0.75
+    },
+    "U": {
+      "n": 149,
+      "mae": 2.124,
+      "at_risk_n": 28,
+      "at_risk_recall": 0.893,
+      "flag_rate": 0.517
+    }
+  }
+}
