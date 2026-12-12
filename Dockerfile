@@ -15,6 +15,8 @@ RUN python -m scorepredictor.train --stage start --trials ${TRIALS} \
 FROM python:3.12-slim
 ENV PIP_NO_CACHE_DIR=1 PYTHONUNBUFFERED=1 MODELS_DIR=/app/models
 RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
+LABEL org.opencontainers.image.source="https://github.com/swamilalit/AcademicScorePredictor" \
+      org.opencontainers.image.licenses="MIT"
 WORKDIR /app
 COPY pyproject.toml README.md ./
 COPY src ./src
